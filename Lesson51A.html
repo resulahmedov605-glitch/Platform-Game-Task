@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="Lesson51A.js"></script>
+    <title>Platform Game</title>
+</head>
+<body class="flex items-center justify-center h-screen bg-gray-300 relative">
+
+    <nav class="absolute top-0 w-full p-3 bg-blue-800 text-white z-20">
+        <h1 class="text-2xl font-bold flex items-center justify-center">Welcome to Platform Game!</h1>
+    </nav>
+
+    <div id="start-menu" class="absolute inset-0 flex items-center justify-center bg-black/60 z-10">
+        <div class="bg-white rounded-2xl shadow-2xl px-10 py-8 text-center max-w-md w-11/12">
+            <h2 class="text-3xl font-extrabold mb-4 text-blue-800">Platform Game</h2>
+            <p class="text-gray-700 mb-6">Macəra üçün hazirsansa, aşağidaki düyməyə bas və oyuna başla!</p>
+            <button id="start-button" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 hover:cursor-pointer text-white font-semibold rounded-full shadow-md transition-colors w-full">Start Game</button>
+        </div>
+    </div>
+
+    <canvas id="game" class="border-2 border-gray-800 shadow-xl bg-white rounded-xl z-0"></canvas>
+
+</body>
+</html>
